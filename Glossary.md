@@ -1,7 +1,7 @@
 # Glossary
 
-* **Pawn**: a movable object that can optionally sit on a _Tile_ (e.g. a chess queen or king);
-* **Tile**: a logical location of the _Board_ that can optionally contain a _Pawn_ (e.g. a chess square);
+* **Pawn**: a movable object that can optionally be associated to a _Tile_ (e.g. a chess queen or king);
+* **Tile**: a logical location of the _Board_ that can optionally be associated to a _Pawn_ (e.g. a chess square);
 * **Board**: a set of logically structured _Tiles_ (e.g. a chess board);
 * **Board State**: the current state of the _Board_, that is how pawns are positioned on _Tiles_ (e.g. a particular configuration of a chess board);
 * **Game State**: global state of a particular game, including _Board State_ and other game specific information (e.g. chess board state + player to move + castling permissions + ...);
