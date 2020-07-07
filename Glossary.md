@@ -4,6 +4,7 @@
 * **Tile**: a logical location of the _Board_ that can optionally be associated to a _Pawn_ (e.g. a chess square);
 * **Board**: a set of logically structured _Tiles_ (e.g. a chess board);
 * **Board State**: the current state of the _Board_, that is how pawns are positioned on _Tiles_ (e.g. a particular configuration of a chess board);
+* **Game Flow**: the definition of game phases (e.g. turns, turn structure, stages);
 * **Game State**: global state of a particular game, including _Board State_ and other game specific information (e.g. chess board state + player to move + castling permissions + ...);
 * **Move**: an operation that changes the current _Game State_ and that comprises 0 or more modification of the _Board State_ (e.g. castling);
 * **Player**: an external entity capable of performing _Moves_ on the _Board_ (e.g. the white/black player);
